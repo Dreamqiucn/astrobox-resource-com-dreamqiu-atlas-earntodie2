@@ -1,0 +1,147 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.earntodie2",
+    "restype": "other",
+    "name": "战车撞僵尸2",
+    "description": "油表见底，加油站就在坡顶。最后一点助推，是留给上坡，还是现在就点火，飞过前面那排木箱？\n\n从西部荒原出发，开着一辆越野小车冲进尸群。每天收车后，把挣来的钱花在最需要的地方。总是差一点才到站，就换个大油箱。撞上路障容易散架，就装上撞角和护甲。等冰淇淋车、消防车和矿石运输车陆续到手，同一段断桥也会有新的过法。\n\n横握手环，按住油门加速，手指上下滑动调整车头。装上推进器后，向内滑动就能助推。试着落在高架上，看看平时从桥下经过时漏掉了什么。\n\n本体含 10 辆车、8 类改装、10 个区域共 30 段公路，还有 50 项区域任务和 116 个生存包。完整主线可独立游玩。\n\n每组截图的第 8 至 12 张展示另售的「尸潮突围拓展包」。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-336x480-01.png",
+      "media/02-pro-336x480-02.png",
+      "media/03-pro-336x480-03.png",
+      "media/04-pro-336x480-04.png",
+      "media/05-pro-336x480-05.png",
+      "media/06-pro-336x480-06.png",
+      "media/07-pro-336x480-07.png",
+      "media/08-pro-336x480-08.png",
+      "media/09-pro-336x480-09.png",
+      "media/10-pro-336x480-10.png",
+      "media/11-pro-336x480-11.png",
+      "media/12-pro-336x480-12.png",
+      "media/13-narrow-212x520-01.png",
+      "media/14-narrow-212x520-02.png",
+      "media/15-narrow-212x520-03.png",
+      "media/16-narrow-212x520-04.png",
+      "media/17-narrow-212x520-05.png",
+      "media/18-narrow-212x520-06.png",
+      "media/19-narrow-212x520-07.png",
+      "media/20-narrow-212x520-08.png",
+      "media/21-narrow-212x520-09.png",
+      "media/22-narrow-212x520-10.png",
+      "media/23-narrow-212x520-11.png",
+      "media/24-narrow-212x520-12.png",
+      "media/25-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.earntodie2",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    },
+    {
+      "title": "安装教程",
+      "url": "https://www.bilibili.com/video/BV1Br2rzEEqq/",
+      "icon": "play-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，开放 10 区 30 段主线、10 辆战车和 8 类改装。可另购尸潮突围拓展包，解锁四种挑战。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.earntodie2"
+      }
+    }
+  }
+}
